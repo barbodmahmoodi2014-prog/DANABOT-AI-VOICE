@@ -1,0 +1,4 @@
+pyTelegramBotAPI>=4.29.1,<5
+openai>=1.68.0
+groq>=0.18.0
+python-dotenv>=1.0.1
